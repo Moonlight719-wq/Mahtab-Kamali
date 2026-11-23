@@ -15,7 +15,9 @@
         <div class="grid-overlay"></div>
         <div class="cyber-wave"></div>
     </div>
-    <div class="mouse-glow" id="mouseGlow"></div>
+    <div class="mouse-glow" id="mouseGlow">
+        <span class="mouse-glow-shadow" id="mouseGlowLabel">MAHTAB</span>
+    </div>
     <div class="top-bar-wrapper">
         <header class="site-header">
             <a class="brand-container" href="#home"><span class="brand-title">MAHTAB<span>.</span></span></a>
@@ -24,7 +26,7 @@
                 <a href="#experience" data-fa="سوابق کاری" data-en="Experience">سوابق کاری</a>
                 <a href="#certifications" data-fa="گواهی‌نامه‌ها" data-en="Certifications">گواهی‌نامه‌ها</a>
                 <a href="#education" data-fa="تحصیلات" data-en="Education">تحصیلات</a>
-                <a href="#projects" data-fa="مقاله و لابراتوارها" data-en="Papers & Labs">مقاله و لابراتوارها</a>
+                <a href="#projects" data-fa="تحقیق و لابراتوارها" data-en="Research & Labs">تحقیق و لابراتوارها</a>
                 <a href="#contact" data-fa="ارتباط" data-en="Contact">ارتباط</a>
             </nav>
             <div class="header-actions">
@@ -46,10 +48,6 @@
                     <h1 class="gradient-text" data-fa="فاطمه کمالی روستا" data-en="Fatemeh Kamaliroosta">فاطمه کمالی روستا</h1>
                     <h2 class="hero-subtitle" data-fa="کارشناس فناوری اطلاعات | تحلیلگر امنیت (SOC Tier 1)" data-en="IT Specialist | SOC Tier 1 Analyst">کارشناس فناوری اطلاعات | تحلیلگر امنیت (SOC Tier 1)</h2>
                     <p class="hero-desc" data-fa="کارشناس فناوری اطلاعات با بیش از ۲.۵ سال سابقه کار در زمینه پشتیبانی سیستم‌ها، عیب‌یابی مشکلات شبکه و کار با سرویس‌های Active Directory، MikroTik و FortiGate. آشنا با مبانی سیستم‌عامل‌های ویندوز و لینوکس. دارای آموزش تخصصی در حوزه SOC Tier 1، SIEM (Splunk) و تحلیل لاگ، و علاقه‌مند به توسعه مهارت‌ها و فعالیت تخصصی در مرکز عملیات امنیت (SOC)." data-en="IT Specialist with over 2.5 years of experience in system support, network troubleshooting, and working with Active Directory, MikroTik, and FortiGate services. Familiar with Windows and Linux operating systems. Specialized training in SOC Tier 1, SIEM (Splunk), and log analysis, with an interest in developing skills and working professionally in a Security Operations Center (SOC).">کارشناس فناوری اطلاعات با بیش از ۲.۵ سال سابقه کار در زمینه پشتیبانی سیستم‌ها، عیب‌یابی مشکلات شبکه و کار با سرویس‌های Active Directory، MikroTik و FortiGate. آشنا با مبانی سیستم‌عامل‌های ویندوز و لینوکس. دارای آموزش تخصصی در حوزه SOC Tier 1، SIEM (Splunk) و تحلیل لاگ، و علاقه‌مند به توسعه مهارت‌ها و فعالیت تخصصی در مرکز عملیات امنیت (SOC).</p>
-                    <div class="hero-actions">
-                        <a class="primary-link" href="#certifications" data-fa="مشاهده مدارک و گواهی‌ها" data-en="View Certificates">مشاهده مدارک و گواهی‌ها</a>
-                        <a class="secondary-link" href="#projects" data-fa="مقاله و لابراتوارها" data-en="Papers & Labs">مقاله و لابراتوارها</a>
-                    </div>
                 </div>
                 <div class="terminal-window" dir="ltr">
                     <div class="terminal-header"><span class="t-dot red"></span><span class="t-dot yellow"></span><span class="t-dot green"></span><span class="t-title">soc-analyst@mahtabkamali:~</span></div>
@@ -135,69 +133,69 @@
                 <span class="section-tag">03 // CERTIFICATIONS</span>
                 <h2 data-fa="مدارک و گواهی‌نامه‌ها" data-en="Certifications">مدارک و گواهی‌نامه‌ها</h2>
             </div>
-            <p data-fa="برای مشاهده سرفصل‌ها و فایل PDF هر دوره روی دکمه‌ها کلیک کنید." data-en="Click buttons to view curriculum or certificate PDF.">برای مشاهده سرفصل‌ها و فایل PDF هر دوره روی دکمه‌ها کلیک کنید.</p>
+            <p data-fa="برای مشاهده سرفصل‌ها و تصویر هر دوره روی دکمه‌ها کلیک کنید." data-en="Click buttons to view syllabus or certificate image.">برای مشاهده سرفصل‌ها و تصویر هر دوره روی دکمه‌ها کلیک کنید.</p>
             <div class="certs-grid">
                 <article class="cert-card">
                     <div class="cert-body">
-                        <span class="cert-issuer">فن آوران آنیسا | ۱۴۰۵</span>
+                        <span class="cert-issuer" data-fa="فن آوران آنیسا | ۱۴۰۵" data-en="Fanavaran Anisa | 2026">فن آوران آنیسا | ۱۴۰۵</span>
                         <h3>Linux Essentials</h3>
-                        <p class="cert-meta">Self Study</p>
+                        <p class="cert-meta" data-fa="خودخوان (Self Study)" data-en="Self Study">خودخوان (Self Study)</p>
                     </div>
-                    <button class="cert-btn" onclick="openModal('Linux Essentials', 'آشنایی با دستورات پایه لینوکس، مدیریت فایل‌ها، مجوزها و ابزارهای خط فرمان.', ['مدیریت فایل‌ها و پوشه‌ها در لینوکس', 'سیستم مدیریت کاربران و گروه‌ها', 'تنظیمات شبکه و پرمیشن‌ها'])">مشاهده سرفصل‌ها</button>
+                    <button class="cert-btn" data-fa="مشاهده سرفصل‌ها" data-en="View Syllabus" onclick="openModal('Linux Essentials', 'آشنایی با دستورات پایه لینوکس، مدیریت فایل‌ها، مجوزها و ابزارهای خط فرمان.', ['مدیریت فایل‌ها و پوشه‌ها در لینوکس', 'سیستم مدیریت کاربران و گروه‌ها', 'تنظیمات شبکه و پرمیشن‌ها'])">مشاهده سرفصل‌ها</button>
                 </article>
                 <article class="cert-card">
                     <div class="cert-body">
-                        <span class="cert-issuer">آموزشگاه کندو | ۱۴۰۴</span>
+                        <span class="cert-issuer" data-fa="آموزشگاه کندو | ۱۴۰۴" data-en="Kandoo Academy | 2025">آموزشگاه کندو | ۱۴۰۴</span>
                         <h3>SOC Tier 1 (SIEM - Splunk - Security+)</h3>
-                        <p class="cert-meta">طول دوره: ۲۴۰ ساعت</p>
+                        <p class="cert-meta" data-fa="طول دوره: ۲۴۰ ساعت" data-en="Duration: 240 Hours">طول دوره: ۲۴۰ ساعت</p>
                     </div>
-                    <button class="cert-btn" onclick="openModal('SOC Tier 1 & Splunk', 'آموزش تخصصی تحلیل لاگ، مانیتورینگ امنیتی و کار با پلتفرم SIEM برای تحلیلگران سطح یک.', ['مدیریت و تحلیل Windows Event Logs', 'کار با ابزار SIEM (Splunk) و جستجو در لاگ‌ها', 'آشنایی با فریم‌ورک MITRE ATT&CK و پاسخ به حادثه'])">مشاهده سرفصل‌ها</button>
-                    <button class="cert-btn cert-btn-secondary" onclick="openPdf('cert/SOC.pdf', 'SOC Tier 1')">دانلود PDF مدرک</button>
+                    <button class="cert-btn" data-fa="مشاهده سرفصل‌ها" data-en="View Syllabus" onclick="openModal('SOC Tier 1 & Splunk', 'آموزش تخصصی تحلیل لاگ، مانیتورینگ امنیتی و کار با پلتفرم SIEM برای تحلیلگران سطح یک.', ['مدیریت و تحلیل Windows Event Logs', 'کار با ابزار SIEM (Splunk) و جستجو در لاگ‌ها', 'آشنایی با فریم‌ورک MITRE ATT&CK و پاسخ به حادثه'])">مشاهده سرفصل‌ها</button>
+                    <button class="cert-btn cert-btn-secondary" data-fa="مشاهده مدرک" data-en="View Certificate" onclick="openCertImage('cert/SOC.png', 'SOC Tier 1')">مشاهده مدرک</button>
                 </article>
                 <article class="cert-card">
                     <div class="cert-body">
-                        <span class="cert-issuer">آموزشگاه کندو | ۱۴۰۴</span>
+                        <span class="cert-issuer" data-fa="آموزشگاه کندو | ۱۴۰۴" data-en="Kandoo Academy | 2025">آموزشگاه کندو | ۱۴۰۴</span>
                         <h3>MCSA L1 & L2 (MCSE)</h3>
-                        <p class="cert-meta">طول دوره: ۱۲۰ ساعت</p>
+                        <p class="cert-meta" data-fa="طول دوره: ۱۲۰ ساعت" data-en="Duration: 120 Hours">طول دوره: ۱۲۰ ساعت</p>
                     </div>
-                    <button class="cert-btn" onclick="openModal('MCSE & MCSA', 'مدیریت پیشرفته زیرساخت و سرویس‌های شبکه ویندوز سرور.', ['راه‌اندازی و مدیریت Active Directory', 'تنظیمات DNS, DHCP و Group Policy', 'مدیریت امنیت و دسترسی‌ها در ویندوز سرور'])">مشاهده سرفصل‌ها</button>
-                    <button class="cert-btn cert-btn-secondary" onclick="openPdf('cert/MCSE.pdf', 'MCSE')">دانلود PDF مدرک</button>
+                    <button class="cert-btn" data-fa="مشاهده سرفصل‌ها" data-en="View Syllabus" onclick="openModal('MCSE & MCSA', 'مدیریت پیشرفته زیرساخت و سرویس‌های شبکه ویندوز سرور.', ['راه‌اندازی و مدیریت Active Directory', 'تنظیمات DNS, DHCP و Group Policy', 'مدیریت امنیت و دسترسی‌ها در ویندوز سرور'])">مشاهده سرفصل‌ها</button>
+                    <button class="cert-btn cert-btn-secondary" data-fa="مشاهده مدرک" data-en="View Certificate" onclick="openCertImage('cert/MCSE.png', 'MCSE')">مشاهده مدرک</button>
                 </article>
                 <article class="cert-card">
                     <div class="cert-body">
-                        <span class="cert-issuer">آموزشگاه کندو | ۱۴۰۳</span>
+                        <span class="cert-issuer" data-fa="آموزشگاه کندو | ۱۴۰۳" data-en="Kandoo Academy | 2024">آموزشگاه کندو | ۱۴۰۳</span>
                         <h3>MTCNA MikroTik</h3>
-                        <p class="cert-meta">طول دوره: بوت کمپ ۳ روزه</p>
+                        <p class="cert-meta" data-fa="طول دوره: بوت کمپ ۳ روزه" data-en="Duration: 3-Day Bootcamp">طول دوره: بوت کمپ ۳ روزه</p>
                     </div>
-                    <button class="cert-btn" onclick="openModal('MTCNA MikroTik', 'پیکربندی و مدیریت تجهیزات شبکه میکروتیک و روترها.', ['پیکربندی اولیه روتربردها (RouterOS)', 'مدیریت پهنای باند و روتینگ', 'تنظیمات فایروال و NAT'])">مشاهده سرفصل‌ها</button>
-                    <button class="cert-btn cert-btn-secondary" onclick="openPdf('cert/MTCNA.pdf', 'MTCNA')">دانلود PDF مدرک</button>
+                    <button class="cert-btn" data-fa="مشاهده سرفصل‌ها" data-en="View Syllabus" onclick="openModal('MTCNA MikroTik', 'پیکربندی و مدیریت تجهیزات شبکه میکروتیک و روترها.', ['پیکربندی اولیه روتربردها (RouterOS)', 'مدیریت پهنای باند و روتینگ', 'تنظیمات فایروال و NAT'])">مشاهده سرفصل‌ها</button>
+                    <button class="cert-btn cert-btn-secondary" data-fa="مشاهده مدرک" data-en="View Certificate" onclick="openCertImage('cert/MTCNA.png', 'MTCNA')">مشاهده مدرک</button>
                 </article>
                 <article class="cert-card">
                     <div class="cert-body">
-                        <span class="cert-issuer">مجتمع فنی تهران | ۱۴۰۲</span>
+                        <span class="cert-issuer" data-fa="مجتمع فنی تهران | ۱۴۰۲" data-en="Tehran Institute of Technology | 2023">مجتمع فنی تهران | ۱۴۰۲</span>
                         <h3>CCNA Cisco</h3>
-                        <p class="cert-meta">طول دوره: ۱۲۰ ساعت</p>
+                        <p class="cert-meta" data-fa="طول دوره: ۱۲۰ ساعت" data-en="Duration: 120 Hours">طول دوره: ۱۲۰ ساعت</p>
                     </div>
-                    <button class="cert-btn" onclick="openModal('CCNA Cisco', 'مفاهیم تخصصی شبکه، روترها و سوئیچ‌های سیسکو.', ['مدل‌های OSI و TCP/IP', 'پیکربندی سوئیچ‌ها و VLANها', 'آشنایی با پروتکل‌های مسیریابی (OSPF)'])">مشاهده سرفصل‌ها</button>
-                    <button class="cert-btn cert-btn-secondary" onclick="openPdf('cert/CCNA.pdf', 'CCNA')">دانلود PDF مدرک</button>
+                    <button class="cert-btn" data-fa="مشاهده سرفصل‌ها" data-en="View Syllabus" onclick="openModal('CCNA Cisco', 'مفاهیم تخصصی شبکه، روترها و سوئیچ‌های سیسکو.', ['مدل‌های OSI و TCP/IP', 'پیکربندی سوئیچ‌ها و VLANها', 'آشنایی با پروتکل‌های مسیریابی (OSPF)'])">مشاهده سرفصل‌ها</button>
+                    <button class="cert-btn cert-btn-secondary" data-fa="مشاهده مدرک" data-en="View Certificate" onclick="openCertImage('cert/CCNA.png', 'CCNA')">مشاهده مدرک</button>
                 </article>
                 <article class="cert-card">
                     <div class="cert-body">
-                        <span class="cert-issuer">مجتمع فنی تهران | ۱۴۰۲</span>
+                        <span class="cert-issuer" data-fa="مجتمع فنی تهران | ۱۴۰۲" data-en="Tehran Institute of Technology | 2023">مجتمع فنی تهران | ۱۴۰۲</span>
                         <h3>CCNP Cisco</h3>
-                        <p class="cert-meta">طول دوره: ۲۴۰ ساعت</p>
+                        <p class="cert-meta" data-fa="طول دوره: ۲۴۰ ساعت" data-en="Duration: 240 Hours">طول دوره: ۲۴۰ ساعت</p>
                     </div>
-                    <button class="cert-btn" onclick="openModal('CCNP Cisco', 'مفاهیم پیشرفته شبکه و امنیت زیرساخت سازمانی.', ['مسیریابی پیشرفته در مقیاس سازمانی', 'مکانیزم‌های امنیتی در تجهیزات سیسکو', 'عیب‌یابی پیشرفته شبکه'])">مشاهده سرفصل‌ها</button>
-                    <button class="cert-btn cert-btn-secondary" onclick="openPdf('cert/CCNP.pdf', 'CCNP')">دانلود PDF مدرک</button>
+                    <button class="cert-btn" data-fa="مشاهده سرفصل‌ها" data-en="View Syllabus" onclick="openModal('CCNP Cisco', 'مفاهیم پیشرفته شبکه و امنیت زیرساخت سازمانی.', ['مسیریابی پیشرفته در مقیاس سازمانی', 'مکانیزم‌های امنیتی در تجهیزات سیسکو', 'عیب‌یابی پیشرفته شبکه'])">مشاهده سرفصل‌ها</button>
+                    <button class="cert-btn cert-btn-secondary" data-fa="مشاهده مدرک" data-en="View Certificate" onclick="openCertImage('cert/CCNP.png', 'CCNP')">مشاهده مدرک</button>
                 </article>
                 <article class="cert-card">
                     <div class="cert-body">
-                        <span class="cert-issuer">مجتمع فنی تهران | ۱۴۰۱</span>
+                        <span class="cert-issuer" data-fa="مجتمع فنی تهران | ۱۴۰۱" data-en="Tehran Institute of Technology | 2022">مجتمع فنی تهران | ۱۴۰۱</span>
                         <h3>Network+</h3>
-                        <p class="cert-meta">طول دوره: ۳۰ ساعت</p>
+                        <p class="cert-meta" data-fa="طول دوره: ۳۰ ساعت" data-en="Duration: 30 Hours">طول دوره: ۳۰ ساعت</p>
                     </div>
-                    <button class="cert-btn" onclick="openModal('Network+', 'آشنایی با مبانی پایه و ساختار شبکه‌های کامپیوتری.', ['آشنایی با انواع کابل‌ها و توپولوژی‌ها', 'مدل‌های لایه‌ای شبکه', 'آدرس‌دهی IP و پورت‌های پرکاربرد'])">مشاهده سرفصل‌ها</button>
-                    <button class="cert-btn cert-btn-secondary" onclick="openPdf('cert/NETWORK+.pdf', 'Network+')">دانلود PDF مدرک</button>
+                    <button class="cert-btn" data-fa="مشاهده سرفصل‌ها" data-en="View Syllabus" onclick="openModal('Network+', 'آشنایی با مبانی پایه و ساختار شبکه‌های کامپیوتری.', ['آشنایی با انواع کابل‌ها و توپولوژی‌ها', 'مدل‌های لایه‌ای شبکه', 'آدرس‌دهی IP و پورت‌های پرکاربرد'])">مشاهده سرفصل‌ها</button>
+                    <button class="cert-btn cert-btn-secondary" data-fa="مشاهده مدرک" data-en="View Certificate" onclick="openCertImage('cert/NETWORK.png', 'Network+')">مشاهده مدرک</button>
                 </article>
             </div>
         </section>
@@ -223,15 +221,15 @@
 
         <section id="projects" class="content-section">
             <div class="section-header">
-                <span class="section-tag">05 // PAPERS & LABS</span>
-                <h2 data-fa="مقاله و لابراتوارها" data-en="Papers & Labs">مقاله و لابراتوارها</h2>
+                <span class="section-tag">05 // RESEARCH & LABS</span>
+                <h2 data-fa="تحقیق و لابراتوارها" data-en="Research & Labs">تحقیق و لابراتوارها</h2>
             </div>
             <div class="projects-grid">
                 <article class="project-card highlight-card">
-                    <span class="edu-year" data-fa="مقاله علمی پژوهشی" data-en="Scientific Research Paper">مقاله علمی پژوهشی</span>
+                    <span class="edu-year" data-fa="تحقیق" data-en="Research">تحقیق</span>
                     <h3 data-fa="سیستم‌های خبره در امنیت سایبری" data-en="Expert Systems in Cybersecurity">سیستم‌های خبره در امنیت سایبری</h3>
                     <p class="muted" data-fa="پژوهش تخصصی در زمینه تشخیص تهدیدات سایبری با کمک سیستم‌های هوشمند." data-en="Specialized research on detecting cyber threats using intelligent systems.">پژوهش تخصصی در زمینه تشخیص تهدیدات سایبری با کمک سیستم‌های هوشمند.</p>
-                    <a class="project-link" href="notes/security-notes.pdf" target="_blank" rel="noopener noreferrer" data-fa="📄 مشاهده و دانلود PDF مقاله ←" data-en="📄 View & Download Research Paper PDF ←">📄 مشاهده و دانلود PDF مقاله ←</a>
+                    <a class="project-link" href="notes/security-notes.pdf" target="_blank" rel="noopener noreferrer" data-fa="📄 مشاهده و دانلود PDF تحقیق ←" data-en="📄 View & Download Research PDF ←">📄 مشاهده و دانلود PDF تحقیق ←</a>
                     <span class="tag">Research · AI & Security</span>
                 </article>
                 <article class="project-card">
@@ -266,11 +264,11 @@
             <h3 id="modalTitle" class="modal-title">عنوان دوره</h3>
             <p id="modalDesc" class="modal-subtitle">توضیحات دوره</p>
             <div class="modal-body">
-                <strong>سرفصل‌های آموزشی:</strong>
+                <strong id="modalTopicsHeading" data-fa="سرفصل‌های آموزشی:" data-en="Course Syllabus:">سرفصل‌های آموزشی:</strong>
                 <ul id="modalList"></ul>
             </div>
             <div class="modal-actions">
-                <button class="modal-btn" onclick="closeModal()">بستن پنجره</button>
+                <button class="modal-btn" data-fa="بستن پنجره" data-en="Close" onclick="closeModal()">بستن پنجره</button>
             </div>
         </div>
     </div>
@@ -278,6 +276,7 @@
     <script>
         const mouseGlow = document.getElementById("mouseGlow");
         document.addEventListener("mousemove", (e) => {
+            if (!mouseGlow) return;
             mouseGlow.style.left = e.clientX + "px";
             mouseGlow.style.top = e.clientY + "px";
         });
@@ -297,7 +296,9 @@
         faButton.addEventListener("click", () => changeLanguage("fa"));
         enButton.addEventListener("click", () => changeLanguage("en"));
 
-        function openPdf(src, title) { window.open(src, '_blank'); }
+        function openCertImage(src, title) {
+            window.open(src, '_blank');
+        }
 
         function openModal(title, desc, topics) {
             document.getElementById("modalTitle").innerText = title;

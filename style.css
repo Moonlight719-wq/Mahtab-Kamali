@@ -76,6 +76,23 @@ html[lang="en"] body {
     transition: width 0.2s, height 0.2s;
 }
 
+.mouse-glow-shadow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1.55rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: rgba(0, 255, 204, 0.14);
+    text-shadow: 0 0 18px rgba(0, 255, 204, 0.18),
+                 0 0 36px rgba(0, 212, 255, 0.1);
+    white-space: nowrap;
+    pointer-events: none;
+    user-select: none;
+}
+
 .top-bar-wrapper {
     position: sticky;
     top: 0;
@@ -400,6 +417,7 @@ footer {
     border-radius: 12px;
     padding: 1.5rem;
     position: relative;
+    transition: 0.25s ease;
 }
 
 .timeline-header {
@@ -525,10 +543,23 @@ footer {
     display: flex;
     flex-direction: column;
     gap: 0.6rem;
+    transition: 0.25s ease;
+}
+
+.timeline-card:hover,
+.edu-card:hover,
+.project-card:hover {
+    border-color: var(--border-neon);
+    background: var(--bg-card-hover);
 }
 
 .highlight-card {
+    border-color: var(--border-subtle);
+}
+
+.highlight-card:hover {
     border-color: var(--border-neon);
+    background: var(--bg-card-hover);
 }
 
 .edu-year {
@@ -683,5 +714,11 @@ footer {
     .hero-grid,
     .skills-grid-3 {
         grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .mouse-glow-shadow {
+        display: none;
     }
 }
