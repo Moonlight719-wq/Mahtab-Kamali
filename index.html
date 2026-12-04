@@ -25,6 +25,7 @@
                 <a href="#skills" data-fa="مهارت‌ها" data-en="Skills">مهارت‌ها</a>
                 <a href="#experience" data-fa="سوابق کاری" data-en="Experience">سوابق کاری</a>
                 <a href="#certifications" data-fa="گواهی‌نامه‌ها" data-en="Certifications">گواهی‌نامه‌ها</a>
+                <a href="#webinars" data-fa="وبینارها و فروم‌ها" data-en="Webinars & Forums">وبینارها و فروم‌ها</a>
                 <a href="#education" data-fa="تحصیلات" data-en="Education">تحصیلات</a>
                 <a href="#projects" data-fa="تحقیق و لابراتوارها" data-en="Research & Labs">تحقیق و لابراتوارها</a>
                 <a href="#contact" data-fa="ارتباط" data-en="Contact">ارتباط</a>
@@ -200,6 +201,64 @@
             </div>
         </section>
 
+        <section id="webinars" class="content-section">
+            <div class="section-header">
+                <span class="section-tag">03B // WEBINARS & FORUMS</span>
+                <h2 data-fa="وبینارها و فروم‌های امنیتی (SANS)" data-en="Security Webinars & Forums (SANS)">وبینارها و فروم‌های امنیتی (SANS)</h2>
+            </div>
+            <p data-fa="گواهی حضور در وبینارها و فروم‌های تخصصی امنیت دفاعی و SOC." data-en="Attendance certificates for defensive security and SOC forums and webcasts.">گواهی حضور در وبینارها و فروم‌های تخصصی امنیت دفاعی و SOC.</p>
+            <div class="certs-grid">
+                <article class="cert-card">
+                    <div class="cert-body">
+                        <span class="cert-issuer">SANS Institute | Feb 2026</span>
+                        <h3>SANS 2026 SOC, SIEM, SOAR Forum</h3>
+                        <p class="cert-meta" data-fa="مدت: ۶ ساعت" data-en="Duration: 6 Hours">مدت: ۶ ساعت</p>
+                    </div>
+                    <button class="cert-btn cert-btn-secondary" data-fa="مشاهده گواهی" data-en="View Certificate" onclick="openCertImage('cert/SANS 2026 SOC-1.png', 'SANS 2026 SOC, SIEM, SOAR Forum')">مشاهده گواهی</button>
+                </article>
+                <article class="cert-card">
+                    <div class="cert-body">
+                        <span class="cert-issuer">SANS Institute | Nov 2026</span>
+                        <h3>Fall Cyber Solutions Fest 2026: SOC Track</h3>
+                        <p class="cert-meta" data-fa="مدت: ۶ ساعت" data-en="Duration: 6 Hours">مدت: ۶ ساعت</p>
+                    </div>
+                    <button class="cert-btn cert-btn-secondary" data-fa="مشاهده گواهی" data-en="View Certificate" onclick="openCertImage('cert/SOC Track-1.png', 'Fall Cyber Solutions Fest 2026: SOC Track')">مشاهده گواهی</button>
+                </article>
+                <article class="cert-card">
+                    <div class="cert-body">
+                        <span class="cert-issuer">SANS Institute | Aug 2026</span>
+                        <h3>From Tools to Telemetry: Modern Detection & Response</h3>
+                        <p class="cert-meta" data-fa="مدت: ۱ ساعت" data-en="Duration: 1 Hour">مدت: ۱ ساعت</p>
+                    </div>
+                    <button class="cert-btn cert-btn-secondary" data-fa="مشاهده گواهی" data-en="View Certificate" onclick="openCertImage('cert/A Playbook-1.png', 'From Tools to Telemetry')">مشاهده گواهی</button>
+                </article>
+                <article class="cert-card">
+                    <div class="cert-body">
+                        <span class="cert-issuer">SANS Institute | Nov 2026</span>
+                        <h3>Identity Security and Zero Trust Track</h3>
+                        <p class="cert-meta" data-fa="مدت: ۵ ساعت" data-en="Duration: 5 Hours">مدت: ۵ ساعت</p>
+                    </div>
+                    <button class="cert-btn cert-btn-secondary" data-fa="مشاهده گواهی" data-en="View Certificate" onclick="openCertImage('cert/Identity Security-1.png', 'Identity Security and Zero Trust Track')">مشاهده گواهی</button>
+                </article>
+                <article class="cert-card">
+                    <div class="cert-body">
+                        <span class="cert-issuer">SANS Institute | Nov 2026</span>
+                        <h3>Emerging Technologies Track</h3>
+                        <p class="cert-meta" data-fa="مدت: ۵ ساعت" data-en="Duration: 5 Hours">مدت: ۵ ساعت</p>
+                    </div>
+                    <button class="cert-btn cert-btn-secondary" data-fa="مشاهده گواهی" data-en="View Certificate" onclick="openCertImage('cert/Emerging Technologies-1.png', 'Emerging Technologies Track')">مشاهده گواهی</button>
+                </article>
+                <article class="cert-card">
+                    <div class="cert-body">
+                        <span class="cert-issuer">SANS Institute | Nov 2026</span>
+                        <h3>From Config Files to Attack Paths (AI & OT)</h3>
+                        <p class="cert-meta" data-fa="مدت: ۱ ساعت" data-en="Duration: 1 Hour">مدت: ۱ ساعت</p>
+                    </div>
+                    <button class="cert-btn cert-btn-secondary" data-fa="مشاهده گواهی" data-en="View Certificate" onclick="openCertImage('cert/From Config Files-1.png', 'From Config Files to Attack Paths')">مشاهده گواهی</button>
+                </article>
+            </div>
+        </section>
+
         <section id="education" class="content-section">
             <div class="section-header">
                 <span class="section-tag">04 // EDUCATION</span>
@@ -297,7 +356,7 @@
         enButton.addEventListener("click", () => changeLanguage("en"));
 
         function openCertImage(src, title) {
-            window.open(src, '_blank');
+            window.open(encodeURI(src), '_blank', 'noopener,noreferrer');
         }
 
         function openModal(title, desc, topics) {
